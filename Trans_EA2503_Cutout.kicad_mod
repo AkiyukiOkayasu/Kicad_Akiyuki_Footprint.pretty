@@ -1,0 +1,329 @@
+(footprint "Trans_EA2503_Cutout"
+	(version 20260206)
+	(generator "pcbnew")
+	(generator_version "10.0")
+	(layer "F.Cu")
+	(descr "API 2503 style Audio Output Transformer with PCB cutout")
+	(tags "API 2503 style Audio Output Transformer")
+	(property "Reference" "TR1"
+		(at -21.5 18.5 0)
+		(unlocked yes)
+		(layer "F.SilkS")
+		(uuid "e09bf711-b462-49ff-8026-df96c8bb4d06")
+		(effects
+			(font
+				(size 1 1)
+				(thickness 0.15)
+			)
+		)
+	)
+	(property "Value" "Trans_EA2503"
+		(at 0 1 0)
+		(unlocked yes)
+		(layer "F.Fab")
+		(uuid "e86edd5e-df0f-4711-bb86-0f5b650a7027")
+		(effects
+			(font
+				(size 1 1)
+				(thickness 0.15)
+			)
+		)
+	)
+	(property "Datasheet" "https://www.capi-gear.com/catalog/images/gallery/2503/2503-specs.pdf"
+		(at 0 0 0)
+		(unlocked yes)
+		(layer "F.Fab")
+		(hide yes)
+		(uuid "67770f6e-bd11-45a6-af6b-2c44e69b838c")
+		(effects
+			(font
+				(size 1 1)
+				(thickness 0.15)
+			)
+		)
+	)
+	(property "Description" "API 2503 style Audio Output Transformer"
+		(at 0 0 0)
+		(unlocked yes)
+		(layer "F.Fab")
+		(hide yes)
+		(uuid "5b908649-2b31-4841-b2a9-67f9c8d53ca2")
+		(effects
+			(font
+				(size 1 1)
+				(thickness 0.15)
+			)
+		)
+	)
+	(attr through_hole)
+	(duplicate_pad_numbers_are_jumpers no)
+	(fp_rect
+		(start -24 -20)
+		(end 24 20)
+		(stroke
+			(width 0.1)
+			(type solid)
+		)
+		(fill no)
+		(layer "F.SilkS")
+		(uuid "1c11cf43-0ef9-43af-a0dd-a7443357bc68")
+	)
+	(fp_rect
+		(start -17 -12.3)
+		(end 17 12.3)
+		(radius 1)
+		(stroke
+			(width 0.1)
+			(type solid)
+		)
+		(fill no)
+		(layer "Edge.Cuts")
+		(uuid "f682c9f5-72a7-4fce-afae-55d0e55c9f57")
+	)
+	(fp_rect
+		(start -24.5 -20.5)
+		(end 24.5 20.5)
+		(stroke
+			(width 0.05)
+			(type default)
+		)
+		(fill no)
+		(layer "F.CrtYd")
+		(uuid "f1c689bd-2b0e-465d-a92a-317075c3c926")
+	)
+	(fp_rect
+		(start -15.494 -11.811)
+		(end 15.494 11.811)
+		(stroke
+			(width 0.1)
+			(type solid)
+		)
+		(fill no)
+		(layer "F.Fab")
+		(uuid "468fb111-b7f5-446b-9fa0-dfc526abd690")
+	)
+	(fp_text user "Gray"
+		(at -18.9 30 0)
+		(unlocked yes)
+		(layer "F.SilkS")
+		(uuid "e648f833-2704-440c-84b8-8bee61c948b6")
+		(effects
+			(font
+				(size 0.8 0.8)
+			)
+			(justify left bottom)
+		)
+	)
+	(fp_text user "Blue"
+		(at -14 30 0)
+		(unlocked yes)
+		(layer "F.SilkS")
+		(uuid "33a07723-0dee-4bd5-bade-13e56a0f4bac")
+		(effects
+			(font
+				(size 0.8 0.8)
+			)
+			(justify left bottom)
+		)
+	)
+	(fp_text user "Yellow"
+		(at -9.3 30 0)
+		(unlocked yes)
+		(layer "F.SilkS")
+		(uuid "a52dd219-79ee-4e98-a600-32b87f029075")
+		(effects
+			(font
+				(size 0.8 0.8)
+			)
+			(justify left bottom)
+		)
+	)
+	(fp_text user "Red"
+		(at -3.6 30 0)
+		(unlocked yes)
+		(layer "F.SilkS")
+		(uuid "64f52c93-6556-4009-95a9-20bc11777a81")
+		(effects
+			(font
+				(size 0.8 0.8)
+			)
+			(justify left bottom)
+		)
+	)
+	(fp_text user "Violet"
+		(at 0.8 30 0)
+		(unlocked yes)
+		(layer "F.SilkS")
+		(uuid "cc7c8e49-25f2-4e6e-9cd0-d67e496cc395")
+		(effects
+			(font
+				(size 0.8 0.8)
+			)
+			(justify left bottom)
+		)
+	)
+	(fp_text user "Green"
+		(at 5.8 30 0)
+		(unlocked yes)
+		(layer "F.SilkS")
+		(uuid "71468ae2-34ec-474f-86dd-3218091f8135")
+		(effects
+			(font
+				(size 0.8 0.8)
+			)
+			(justify left bottom)
+		)
+	)
+	(fp_text user "Orange"
+		(at 10.5 30 0)
+		(unlocked yes)
+		(layer "F.SilkS")
+		(uuid "1baa6b51-4189-4e71-a6d8-7a7998097b46")
+		(effects
+			(font
+				(size 0.8 0.8)
+			)
+			(justify left bottom)
+		)
+	)
+	(fp_text user "Brown"
+		(at 15.8 30 0)
+		(unlocked yes)
+		(layer "F.SilkS")
+		(uuid "b1f78099-4f2f-4103-9440-b738355b4dee")
+		(effects
+			(font
+				(size 0.8 0.8)
+			)
+			(justify left bottom)
+		)
+	)
+	(fp_text user "${REFERENCE}"
+		(at 0 2.5 0)
+		(unlocked yes)
+		(layer "F.Fab")
+		(uuid "fa457938-ed2d-4474-87a4-6433fa302b63")
+		(effects
+			(font
+				(size 1 1)
+				(thickness 0.15)
+			)
+		)
+	)
+	(pad "" np_thru_hole circle
+		(at 0 -15.875)
+		(size 4.5 4.5)
+		(drill 4)
+		(layers "*.Cu" "*.Mask")
+		(uuid "14c7f72b-9443-4c19-a71a-eb34a5052b00")
+		(padstack
+			(mode front_inner_back)
+			(layer "Inner"
+				(shape circle)
+				(size 4.5 4.5)
+				(zone_connect -1)
+			)
+			(layer "B.Cu"
+				(shape circle)
+				(size 6 6)
+				(zone_connect -1)
+			)
+		)
+	)
+	(pad "" np_thru_hole circle
+		(at 0 15.875)
+		(size 4.5 4.5)
+		(drill 4)
+		(layers "*.Cu" "*.Mask")
+		(uuid "6c713eb8-f6a5-4056-88f4-caabfc1fe545")
+		(padstack
+			(mode front_inner_back)
+			(layer "Inner"
+				(shape circle)
+				(size 4.5 4.5)
+				(zone_connect -1)
+			)
+			(layer "B.Cu"
+				(shape circle)
+				(size 6 6)
+				(zone_connect -1)
+			)
+		)
+	)
+	(pad "1" thru_hole circle
+		(at 17.5 26.8)
+		(size 2.6 2.6)
+		(drill 1.4)
+		(layers "*.Cu" "*.Mask")
+		(remove_unused_layers no)
+		(uuid "4eac7ba6-17b1-4782-9826-9b501490f80a")
+	)
+	(pad "2" thru_hole circle
+		(at 12.5 26.8)
+		(size 2.6 2.6)
+		(drill 1.4)
+		(layers "*.Cu" "*.Mask")
+		(remove_unused_layers no)
+		(uuid "3a89d768-65c8-407c-978e-7514cbfa28ca")
+	)
+	(pad "3" thru_hole circle
+		(at 7.5 26.8)
+		(size 2.6 2.6)
+		(drill 1.4)
+		(layers "*.Cu" "*.Mask")
+		(remove_unused_layers no)
+		(uuid "39982940-028a-4c22-a675-1cb649edf023")
+	)
+	(pad "4" thru_hole circle
+		(at 2.5 26.8)
+		(size 2.6 2.6)
+		(drill 1.4)
+		(layers "*.Cu" "*.Mask")
+		(remove_unused_layers no)
+		(uuid "dc81299f-f05a-412b-a0e8-e3beea16f6a5")
+	)
+	(pad "5" thru_hole circle
+		(at -2.5 26.8)
+		(size 2.6 2.6)
+		(drill 1.4)
+		(layers "*.Cu" "*.Mask")
+		(remove_unused_layers no)
+		(uuid "5a9ccfa6-3d5f-446c-8c13-43125cac3c3c")
+	)
+	(pad "6" thru_hole circle
+		(at -7.5 26.8)
+		(size 2.6 2.6)
+		(drill 1.4)
+		(layers "*.Cu" "*.Mask")
+		(remove_unused_layers no)
+		(uuid "1e55a2ba-2069-4a56-a88e-1b31c387fca6")
+	)
+	(pad "7" thru_hole circle
+		(at -12.5 26.8)
+		(size 2.6 2.6)
+		(drill 1.4)
+		(layers "*.Cu" "*.Mask")
+		(remove_unused_layers no)
+		(uuid "ac201137-0951-4dc2-9fbb-02f224a7a67b")
+	)
+	(pad "8" thru_hole circle
+		(at -17.5 26.8)
+		(size 2.6 2.6)
+		(drill 1.4)
+		(layers "*.Cu" "*.Mask")
+		(remove_unused_layers no)
+		(uuid "416da711-7101-4e28-912d-896004e7d4ef")
+	)
+	(embedded_fonts no)
+	(model "${AKIYUKIKICAD3D}/EA2503.stp"
+		(offset
+			(xyz 0 0 8.5)
+		)
+		(scale
+			(xyz 1 1 1)
+		)
+		(rotate
+			(xyz -0 -0 -0)
+		)
+	)
+)
