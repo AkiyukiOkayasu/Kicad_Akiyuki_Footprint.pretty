@@ -8,7 +8,7 @@
 		(at 21 7.6 0)
 		(unlocked yes)
 		(layer "F.SilkS")
-		(uuid "a876c9a7-5c58-4660-bc23-c123459d0aee")
+		(uuid "988cdcc4-d8d1-47c1-a1e6-81cb00b68bb5")
 		(effects
 			(font
 				(size 1 1)
@@ -20,7 +20,7 @@
 		(at 5.4 -4.8 0)
 		(unlocked yes)
 		(layer "F.Fab")
-		(uuid "52b990cd-1c86-41a0-8ea7-7e8928b1eaf5")
+		(uuid "e12528ed-898d-48ca-b694-193c44e301d1")
 		(effects
 			(font
 				(size 1 1)
@@ -33,7 +33,7 @@
 		(unlocked yes)
 		(layer "F.Fab")
 		(hide yes)
-		(uuid "021897cc-cec7-4654-9380-1ac805218ceb")
+		(uuid "7f220df2-d4d9-471c-83fa-4ad4fde5a367")
 		(effects
 			(font
 				(size 1 1)
@@ -46,7 +46,7 @@
 		(unlocked yes)
 		(layer "F.Fab")
 		(hide yes)
-		(uuid "d235d5cb-1870-49c3-b493-daae8ce29827")
+		(uuid "4396d450-2e42-49bf-be47-db5e0474f30f")
 		(effects
 			(font
 				(size 1 1)
@@ -57,7 +57,7 @@
 	(property "Pin" "Mill-Max 3103-2-00-15-00-00-08-0"
 		(at 4 11.5 0)
 		(layer "F.Fab")
-		(uuid "c7287924-5be1-4277-80a2-c70eff752459")
+		(uuid "83f55921-55aa-4a18-b59f-fb4138518eb6")
 		(effects
 			(font
 				(size 1 1)
@@ -68,7 +68,7 @@
 	(property "Pin_alt" "Mill-Max 3103-2-00-21-00-00-08-0"
 		(at 4 13.5 0)
 		(layer "F.Fab")
-		(uuid "db9f9761-ecdb-410a-9d6f-694b23f8a37f")
+		(uuid "c3768e3e-1371-4ad1-8654-31b31f618c1a")
 		(effects
 			(font
 				(size 1 1)
@@ -89,7 +89,7 @@
 		)
 		(fill no)
 		(layer "F.CrtYd")
-		(uuid "8e4c86d1-2929-4c59-8209-dee9f66865f0")
+		(uuid "882df954-dcf5-4ab1-9c39-271df7a11c5d")
 	)
 	(fp_circle
 		(center -6.07 -10.6)
@@ -100,7 +100,7 @@
 		)
 		(fill no)
 		(layer "F.CrtYd")
-		(uuid "12ba0e27-463f-40f8-9bca-cfaaba2de818")
+		(uuid "2248cd32-8dba-415e-b666-9d2580000fad")
 	)
 	(fp_circle
 		(center -6.07 -5.5)
@@ -111,7 +111,7 @@
 		)
 		(fill no)
 		(layer "F.CrtYd")
-		(uuid "f2215cff-6c87-4272-a959-3e6385d4e66a")
+		(uuid "12804026-3f0e-4c70-976f-44e67b78534f")
 	)
 	(fp_circle
 		(center -6.07 -0.4)
@@ -122,7 +122,7 @@
 		)
 		(fill no)
 		(layer "F.CrtYd")
-		(uuid "6bd9771c-277a-4d8e-ad2f-0ceb0157dbfe")
+		(uuid "cbdf2d99-3917-450b-a824-19821872c2df")
 	)
 	(fp_circle
 		(center 14.26 -8.04)
@@ -133,7 +133,7 @@
 		)
 		(fill no)
 		(layer "F.CrtYd")
-		(uuid "1ac8ceb2-0529-4d8a-9465-0420419da885")
+		(uuid "e5afcdb0-2df9-4406-a58e-f5e99923774b")
 	)
 	(fp_circle
 		(center 14.26 -2.96)
@@ -144,7 +144,7 @@
 		)
 		(fill no)
 		(layer "F.CrtYd")
-		(uuid "9a4e4245-7ab7-4cb3-97c3-5cb8a9473f83")
+		(uuid "cf72e277-e933-45ad-85ce-5bced6e9c855")
 	)
 	(fp_rect
 		(start -11.3 -20.6)
@@ -155,13 +155,13 @@
 		)
 		(fill no)
 		(layer "F.Fab")
-		(uuid "5b2093e1-33fd-4906-b318-21f484429ed2")
+		(uuid "daaa7910-3b75-476e-a837-b5d18eaad874")
 	)
 	(fp_text user "V+"
 		(at -9.7 -15 0)
 		(unlocked yes)
 		(layer "F.SilkS")
-		(uuid "64fd6871-a670-4dd7-93a1-93b0a0a94c5a")
+		(uuid "12d762b5-6070-46da-921b-a9025e5b8e3d")
 		(effects
 			(font
 				(size 1 1)
@@ -174,7 +174,7 @@
 		(at -9.7 -4.6 0)
 		(unlocked yes)
 		(layer "F.SilkS")
-		(uuid "bd087f7c-4939-4995-9c0f-0b5e18dd5baa")
+		(uuid "bdeabbe9-687f-497d-8c67-ffe2f6adde75")
 		(effects
 			(font
 				(size 1 1)
@@ -187,7 +187,7 @@
 		(at -8.8 -9.94 0)
 		(unlocked yes)
 		(layer "F.SilkS")
-		(uuid "8d0e3a6b-50d1-4b6f-928a-f6f6ae4d3944")
+		(uuid "815415ed-0f9b-44da-ad83-466520590ead")
 		(effects
 			(font
 				(size 1 1)
@@ -200,7 +200,7 @@
 		(at -8.75 0.28 0)
 		(unlocked yes)
 		(layer "F.SilkS")
-		(uuid "1742b27e-2d8e-41e8-a2fb-e76ef7172672")
+		(uuid "6a707576-5e0d-40a1-8191-c2832e117cfb")
 		(effects
 			(font
 				(size 1 1)
@@ -213,7 +213,7 @@
 		(at 15.75 -7.4 0)
 		(unlocked yes)
 		(layer "F.SilkS")
-		(uuid "3f39b9eb-d30d-4c14-9c57-95739f123512")
+		(uuid "52e3c973-2b85-4fcf-a862-2549d5100153")
 		(effects
 			(font
 				(size 1 1)
@@ -226,7 +226,7 @@
 		(at 15.75 -2.3 0)
 		(unlocked yes)
 		(layer "F.SilkS")
-		(uuid "1fd4a692-9ce5-4372-9e10-f18cbf07a97e")
+		(uuid "0b0afa58-bfc6-4dda-9522-d0b91c7ecb64")
 		(effects
 			(font
 				(size 1 1)
@@ -239,7 +239,7 @@
 		(at 3.7 -6.4 0)
 		(unlocked yes)
 		(layer "F.Fab")
-		(uuid "abbc2cf6-07dc-4420-8fcb-9f5e17fbe0b9")
+		(uuid "dd51eed4-ccf2-452b-a4b1-09537e31e5df")
 		(effects
 			(font
 				(size 1 1)
@@ -250,7 +250,7 @@
 	(pad "1" thru_hole circle
 		(at 14.26 -2.96 180)
 		(size 2.3 2.3)
-		(drill 1.09)
+		(drill 1.15)
 		(layers "*.Cu" "*.Mask")
 		(remove_unused_layers no)
 		(teardrops
@@ -264,12 +264,12 @@
 			(allow_two_segments yes)
 			(prefer_zone_connections yes)
 		)
-		(uuid "a14ed00d-c99c-4a41-8b1d-2fb577c62087")
+		(uuid "8501c40c-924d-448e-a5ea-1ce295cd29f4")
 	)
 	(pad "2" thru_hole circle
 		(at 14.26 -8.04 180)
 		(size 2.3 2.3)
-		(drill 1.09)
+		(drill 1.15)
 		(layers "*.Cu" "*.Mask")
 		(remove_unused_layers no)
 		(teardrops
@@ -283,12 +283,12 @@
 			(allow_two_segments yes)
 			(prefer_zone_connections yes)
 		)
-		(uuid "a8fc5027-35eb-4de7-832d-07483590507b")
+		(uuid "a62a78b8-53a6-409b-849f-52bcdfe88c33")
 	)
 	(pad "3" thru_hole circle
 		(at -6.06 -15.66 180)
 		(size 2.3 2.3)
-		(drill 1.09)
+		(drill 1.15)
 		(layers "*.Cu" "*.Mask")
 		(remove_unused_layers no)
 		(teardrops
@@ -302,12 +302,12 @@
 			(allow_two_segments yes)
 			(prefer_zone_connections yes)
 		)
-		(uuid "d2d84a3c-e5e5-4cc1-9de9-8f552c722afa")
+		(uuid "c5f2c6f8-7368-4b07-a395-35da5f6fc066")
 	)
 	(pad "4" thru_hole circle
 		(at -6.06 -10.58 180)
 		(size 2.3 2.3)
-		(drill 1.09)
+		(drill 1.15)
 		(layers "*.Cu" "*.Mask")
 		(remove_unused_layers no)
 		(teardrops
@@ -321,12 +321,12 @@
 			(allow_two_segments yes)
 			(prefer_zone_connections yes)
 		)
-		(uuid "fe32d82b-e61b-49fd-bde5-c7c8390fba72")
+		(uuid "06982d8e-e370-4be7-b186-fc83d5495976")
 	)
 	(pad "5" thru_hole circle
 		(at -6.06 -5.5 180)
 		(size 2.3 2.3)
-		(drill 1.09)
+		(drill 1.15)
 		(layers "*.Cu" "*.Mask")
 		(remove_unused_layers no)
 		(teardrops
@@ -340,12 +340,12 @@
 			(allow_two_segments yes)
 			(prefer_zone_connections yes)
 		)
-		(uuid "3e6af679-7cad-4191-b086-f7f8a22c0400")
+		(uuid "c04ff650-e55c-4506-b637-83561e4e401f")
 	)
 	(pad "6" thru_hole circle
 		(at -6.06 -0.42 180)
 		(size 2.3 2.3)
-		(drill 1.09)
+		(drill 1.15)
 		(layers "*.Cu" "*.Mask")
 		(remove_unused_layers no)
 		(teardrops
@@ -359,10 +359,11 @@
 			(allow_two_segments yes)
 			(prefer_zone_connections yes)
 		)
-		(uuid "c94cd300-9a45-437b-bea2-165c8931fa7e")
+		(uuid "db91eabc-8303-47d1-b726-6f65a4634876")
 	)
 	(embedded_fonts no)
 	(model "${AKIYUKIKICAD3D}/DOA_2520.stp"
+		(hide yes)
 		(offset
 			(xyz 4 5.5 0)
 		)
